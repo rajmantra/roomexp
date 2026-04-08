@@ -1,0 +1,38 @@
+# Instagram Post Generator Configuration
+
+# Pollinations API Settings
+pollinations:
+  api_key: "YOUR_API_KEY"  # Get from https://enter.pollinations.ai
+  base_url: "https://gen.pollinations.ai"
+  default_model: "flux"  # Image generation model
+  text_model: "openai"  # Text generation model
+
+# Instagram Settings
+instagram:
+  username: "your_username"
+  password: "your_password"
+  # Or use Instagram Graph API for business accounts
+  access_token: "YOUR_INSTAGRAM_ACCESS_TOKEN"
+  instagram_business_id: "YOUR_INSTAGRAM_BUSINESS_ID"
+
+# Post Settings
+posts:
+  default_aspect_ratio: "1:1"  # Square (1:1), Portrait (4:5), Landscape (1.91:1)
+  default_size: "1080x1080"
+  output_directory: "./generated_posts"
+  save_captions: true
+
+# Scheduling (optional)
+scheduler:
+  enabled: false
+  default_time: "09:00"  # Time to post (24h format)
+  timezone: "UTC"
+
+# Content Templates
+templates:
+  hashtags:
+    - "#AIArt"
+    - "#DigitalArt"
+    - "#GeneratedArt"
+    - "#MachineLearning"
+    - "#CreativeAI"
